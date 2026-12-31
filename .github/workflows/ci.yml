@@ -36,3 +36,13 @@ jobs:
           name: test-report
           path: build/reports/tests/
           retention-days: 7
+
+      - uses: docker/setup-buildx-action@v4
+
+      - name: Build Docker image
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: false
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
