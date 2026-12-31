@@ -1,3 +1,7 @@
 spring:
   application:
     name: E1I4-BE
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
