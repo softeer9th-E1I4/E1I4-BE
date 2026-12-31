@@ -46,6 +46,11 @@ spotless {
     }
 }
 
+// 실행 가능한 jar(bootJar)만 만든다. plain jar 가 함께 있으면 Dockerfile 의 build/libs/*.jar 가 두 개와 겹친다.
+tasks.named('jar') {
+    enabled = false
+}
+
 tasks.named('test') {
     useJUnitPlatform()
 }
