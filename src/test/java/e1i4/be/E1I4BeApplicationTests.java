@@ -9,7 +9,5 @@ import org.springframework.context.annotation.Import;
 class E1I4BeApplicationTests {
 
     @Test
-    void contextLoads() {
-    }
-
+    void contextLoads() {}
 }
