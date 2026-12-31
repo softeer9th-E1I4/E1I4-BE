@@ -1,6 +1,8 @@
 spring:
   application:
     name: E1I4-BE
+  profiles:
+    default: local
   config:
     import: optional:file:.env[.properties]
   datasource:

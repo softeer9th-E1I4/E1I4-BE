@@ -1,0 +1,6 @@
+# 운영 환경 설정. SPRING_PROFILES_ACTIVE=prod 로 실행할 때 적용된다.
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
