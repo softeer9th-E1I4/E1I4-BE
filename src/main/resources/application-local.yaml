@@ -1,0 +1,11 @@
+# 로컬 개발 환경 설정. profile을 지정하지 않으면 이 설정이 적용된다.
+spring:
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.hibernate.orm.jdbc.bind: trace
