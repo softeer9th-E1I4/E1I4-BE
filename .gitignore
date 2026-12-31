@@ -36,6 +36,9 @@ out/
 ### VS Code ###
 .vscode/
 
+### 환경 변수 ###
+.env
+
 ### Claude Code ###
 CLAUDE.local.md
 .claude/settings.local.json
